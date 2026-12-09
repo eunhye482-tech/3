@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현장상점 · 산업안전용품</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#192522;font:16px/1.6 system-ui,sans-serif}button,input,select,textarea{font:inherit}button,.cta{cursor:pointer;border:1px solid #bec8c0;border-radius:7px;padding:.65rem 1rem;background:white;color:inherit;text-decoration:none}button:hover{border-color:#1c694e}button:focus-visible,a:focus-visible{outline:3px solid #478d66;outline-offset:3px}header,main,footer{width:min(1120px,92vw);margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}.brand{font-size:1.55rem;font-weight:900;letter-spacing:-.06em}.hero{background:#172e27;color:white;border-radius:16px;padding:clamp(1.6rem,6vw,5rem);position:relative;overflow:hidden}.hero h1{font-size:clamp(2.25rem,6vw,4.8rem);letter-spacing:-.075em;line-height:1.12;margin:.5rem 0 1rem}.hero p{color:#c5d5cb;margin:0 0 1.7rem}.hero span{color:#daf377;font-weight:750}.cta,.primary{display:inline-block;background:#d9f47c;color:#14291f;border-color:#d9f47c;font-weight:800}.catalog{padding:2.1rem 0}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}.card{background:#fff;border:1px solid #dce3db;border-radius:12px;overflow:hidden}.card img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;background:#fff}.card>div{padding:1rem}.card h3{margin:.25rem 0}.muted,small{color:#54675d}.price{font-size:1.4rem;font-weight:850}.card button{width:100%;margin-top:.8rem}footer{border-top:1px solid #d7e0d7;padding:1rem 0 2rem;color:#54675d}dialog{width:min(720px,94vw);max-height:88vh;border:1px solid #cdd9d0;border-radius:14px;padding:1.25rem}dialog::backdrop{background:#14231dc0}.detail{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.detail img,.extra{width:100%;height:auto}.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:1rem}.close{float:right}.line{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-block:.6rem}label{display:block;margin:.5rem 0}input[type=number]{width:5rem}input,select,textarea{border:1px solid #aab9ae;border-radius:5px;padding:.4rem;max-width:100%}textarea{width:100%}[role=status]{min-height:1.6em;color:#246344}@media(max-width:550px){.detail{grid-template-columns:1fr}header button{padding:.4rem .65rem}}
+html{scroll-behavior:smooth}body{background:#f2f5f8;color:#122336;font-family:system-ui,"Malgun Gothic",sans-serif}header{min-height:80px;display:grid;grid-template-columns:1fr auto;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;letter-spacing:-.055em}.brand b{display:grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:8px;background:#123f65;color:#fff;font:900 1rem system-ui}.masthead{position:sticky;top:0;z-index:2;background:#fff;box-shadow:0 1px 0 #dce5ec}.product-nav{display:flex;gap:.5rem;width:min(1120px,92vw);margin:auto;overflow-x:auto;padding:0 0 .65rem}.product-nav button{white-space:nowrap;background:#f1f5f9;border-color:transparent;border-radius:5px;font-weight:700}.product-nav button[aria-pressed=true],.primary,.cta{background:#123f65;border-color:#123f65;color:#fff}.hero{margin-top:1.4rem;background:radial-gradient(ellipse at 96% 20%,#38728b,transparent 54%),linear-gradient(115deg,#091f38,#143f62);border-radius:12px;padding:clamp(2rem,6vw,5rem)}.hero h1{max-width:17ch}.hero span{color:#aadae4}.hero .cta{background:#fff;border-color:#fff;color:#123f65}.catalog{scroll-margin:10rem}.card{border-color:#dce5ec}.card:hover{box-shadow:0 10px 30px #132b4812}.card button{color:#123f65;font-weight:700}.card img{background:#f8fafc}.intro{position:fixed;inset:0;z-index:5;display:grid;align-items:end;background:#071321;color:white;opacity:1;transition:opacity .35s ease}.intro[hidden]{display:none}.intro.fade{opacity:0;pointer-events:none}.intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}.intro::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071321db,transparent 75%);pointer-events:none}.intro-content{position:relative;z-index:1;padding:clamp(1.25rem,6vw,5rem);display:flex;justify-content:space-between;align-items:end;gap:1rem}.intro-content strong{font-size:clamp(1.65rem,5vw,4.2rem);letter-spacing:-.07em;line-height:1.15}.intro-content button{background:#071321a0;color:white;white-space:nowrap}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intro{transition:none}}@media(max-width:550px){header{min-height:64px}.hero{margin-top:.8rem}.catalog{scroll-margin:8rem}.intro-content{align-items:start;flex-direction:column}}
+.product-menu{width:min(1120px,92vw);margin:auto;display:flex;align-items:center;overflow-x:auto;padding:.55rem 0;border-top:1px solid #e1eaf0;gap:.45rem}.product-menu button{border:0;background:none;white-space:nowrap;padding:.3rem .6rem;color:#244862;font-weight:650}.product-menu button:hover{text-decoration:underline}.catalog{scroll-margin:13rem}.intro-actions{display:flex;flex-wrap:wrap;gap:.5rem}.intro video{background:#071321 url("safety-poster.jpg") center/cover no-repeat}
+</style>
+<div class="intro" id="intro" hidden>
+  <video id="introVideo" muted playsinline preload="none" poster="safety-poster.jpg" aria-hidden="true"></video>
+  <div class="intro-content"><strong>안전은 준비에서<br>시작됩니다</strong><div class="intro-actions"><button id="playIntro" hidden>영상 재생</button><button id="skipIntro">건너뛰기</button></div></div>
+</div>
+<div id="shop">
+<div class="masthead">
+<header><div class="brand"><b aria-hidden="true">H</b>현장상점</div><button id="cartButton">장바구니 (0)</button></header>
+<nav class="product-nav" aria-label="제품 카테고리" id="productNav"><button data-category="전체" aria-pressed="true">전체 제품</button><button data-category="개인보호구" aria-pressed="false">개인보호구</button><button data-category="도로안전" aria-pressed="false">도로안전</button><button data-category="용접안전" aria-pressed="false">용접안전</button></nav>
+<nav class="product-menu" aria-label="제품 바로가기" id="productMenu"></nav>
+</div>
+<main>
+<section class="hero"><span>산업안전용품</span><h1>현장의 안전을<br>준비하는 곳</h1><p>개인 보호구부터 도로·용접 안전용품까지.</p><a class="cta" href="#catalog">전체 제품 보기</a></section>
+<section class="catalog" id="catalog"><div class="toolbar"><h2>상품 목록</h2><label>카테고리 <select id="category"><option>전체</option><option>개인보호구</option><option>도로안전</option><option>용접안전</option></select></label></div><div class="grid" id="products"></div></section>
+</main>
+<footer>개인용 쇼핑몰 시안 · 상품 출처 <a href="https://smartstore.naver.com/nksafety_mall">엔케이몰</a> · 영상 출처 <a href="https://mixkit.co/free-stock-video/man-puts-on-hard-hat-1440/">Mixkit</a> · <button id="replayIntro">인트로 다시 보기</button></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle"><form method="dialog"><button class="close" aria-label="닫기">닫기</button></form><div id="panel"></div><p id="status" role="status"></p></dialog>
+</div>
+<script>
+const cdn = "https://shop-phinf.pstatic.net/";
+const store = "https://smartstore.naver.com/nksafety_mall/products/";
+const products = [
+  {id:"13827047601", name:"듀폰 타이벡 500 방진복", category:"개인보호구", desc:"뉴워크맨 플러스 · 원피스형", specs:[["브랜드","듀폰"],["제품명","타이벡 500 뉴워크맨 플러스"],["형태","원피스형 방진복"]], price:7550, delivery:4000, image:"20261022_9/1792659437846AhfvI_JPEG/47333892760298249_1300147155.jpg?type=o1000_webp", detail:"20261022_124/17926594661446yM7o_JPEG/%ED%83%80%EC%9D%B4%EB%B2%A1500%EC%83%81%EC%84%B8.jpg?type=w848"},
+  {id:"13794448096", name:"제설함 250L", category:"도로안전", desc:"염화칼슘·모래 보관용 · 상호 추가 가능", specs:[["용량","250L"],["구성","소형 제설함 1개"],["보관 용도","제설용 염화칼슘·모래"],["주문제작","상호 추가 가능"]], price:106000, delivery:20000, image:"20261006_175/1791277365973WR6fn_JPEG/125410151123949030_1506951524.jpg?type=o1000_webp"},
+  {id:"13667221167", name:"노란 용접방화포", category:"용접안전", desc:"0.88T × 1m × 20m", price:690000, delivery:10000, image:"20260716_187/1784183503012bWL79_PNG/1373865833117332_2031813403.png?type=o1000_webp", detail:"20260716_60/1784184462061eIuxv_PNG/%EB%8C%80%EC%A7%80_1norang_xiangxi.png?type=w848"}
+];
+const money = amount => amount.toLocaleString("ko-KR") + "원";
+const catalog = document.querySelector("#products");
+const category = document.querySelector("#category");
+const dialog = document.querySelector("#dialog");
+const panel = document.querySelector("#panel");
+const status = document.querySelector("#status");
+const cartButton = document.querySelector("#cartButton");
+const cart = new Map();
+const categoryButtons = [...document.querySelectorAll("[data-category]")];
+
+function renderCatalog() {
+  for (const button of categoryButtons) button.setAttribute("aria-pressed", String(button.dataset.category === category.value));
+  catalog.innerHTML = products.filter(product => category.value === "전체" || product.category === category.value)
+    .map(product => `<article class="card"><img src="${cdn + product.image}" alt="${product.name}"><div><small>${product.category}</small><h3>${product.name}</h3><div class="muted">${product.desc}</div><div class="price">${money(product.price)}</div><small>배송비 ${money(product.delivery)}</small><button data-product="${product.id}">상품 상세</button></div></article>`).join("");
+}
+
+function show(content) {
+  panel.innerHTML = content;
+  status.textContent = "";
+  if (!dialog.open) dialog.showModal();
+}
+
+function updateCart() {
+  const count = [...cart.values()].reduce((sum, quantity) => sum + quantity, 0);
+  cartButton.textContent = "장바구니 (" + count + ")";
+}
+
+function showProduct(product) {
+  const detailImage = product.detail ? `<h3>상세 사진</h3><img class="extra" src="${cdn + product.detail}" alt="${product.name} 상세 설명" loading="lazy">` : "";
+  show(`<h2 id="dialogTitle">${product.name}</h2><div class="detail"><img src="${cdn + product.image}" alt="${product.name}"><div><p>${product.desc}</p><strong class="price">${money(product.price)}</strong><p class="muted">참고 배송비 ${money(product.delivery)}</p><form id="add"><label>수량 <input name="quantity" type="number" min="1" max="999" value="1" required></label><div class="actions"><button class="primary">장바구니 담기</button><button type="button" id="quote">대량 견적</button></div></form><a href="${store + product.id}" target="_blank" rel="noopener">네이버 상품 원본</a></div></div>${detailImage}`);
+  if (product.specs) {
+    const rows = product.specs.map(([label, value]) => `<tr><th scope="row" style="text-align:left;padding-right:1.2rem">${label}</th><td>${value}</td></tr>`).join("");
+    panel.insertAdjacentHTML("beforeend", `<h3>상품 정보</h3><table>${rows}</table>`);
+  }
+  panel.querySelector("#add").onsubmit = event => {
+    event.preventDefault();
+    const quantity = Number(new FormData(event.currentTarget).get("quantity"));
+    cart.set(product.id, (cart.get(product.id) || 0) + quantity);
+    updateCart();
+    status.textContent = product.name + " " + quantity + "개를 담았습니다.";
+  };
+  panel.querySelector("#quote").onclick = () => showQuote(product);
+}
+
+function showQuote(product) {
+  show(`<h2 id="dialogTitle">대량 견적 시안</h2><p>${product.name}</p><form id="quoteForm"><label>수량 <input type="number" min="1" required></label><label>희망 납기 <input type="date"></label><label>요청 사항 <textarea rows="3" placeholder="규격이나 인쇄 문구 등"></textarea></label><button class="primary">견적 접수 체험</button></form>`);
+  panel.querySelector("#quoteForm").onsubmit = event => {
+    event.preventDefault();
+    status.textContent = "견적 접수 화면을 확인했습니다. 입력 내용은 전송되지 않습니다.";
+  };
+}
+
+function showCart() {
+  const items = products.filter(product => cart.has(product.id));
+  const total = items.reduce((sum, product) => sum + product.price * cart.get(product.id), 0);
+  const lines = items.map(product => `<div class="line"><span>${product.name} × ${cart.get(product.id)}</span><button data-remove="${product.id}">삭제</button></div>`).join("");
+  show(`<h2 id="dialogTitle">장바구니</h2>${lines || "<p>장바구니가 비어 있습니다.</p>"}${items.length ? `<p><strong>상품 합계 ${money(total)}</strong> <small>배송비 별도</small></p>` : ""}`);
+}
+
+category.onchange = renderCatalog;
+for (const button of categoryButtons) {
+  button.onclick = () => {
+    category.value = button.dataset.category;
+    renderCatalog();
+    document.querySelector("#catalog").scrollIntoView();
+  };
+}
+const productMenu = document.querySelector("#productMenu");
+for (const product of products) {
+  const button = document.createElement("button");
+  button.textContent = product.name;
+  button.onclick = () => showProduct(product);
+  productMenu.append(button);
+}
+catalog.onclick = event => {
+  const button = event.target.closest("[data-product]");
+  if (button) showProduct(products.find(product => product.id === button.dataset.product));
+};
+cartButton.onclick = showCart;
+panel.onclick = event => {
+  const button = event.target.closest("[data-remove]");
+  if (!button) return;
+  cart.delete(button.dataset.remove);
+  updateCart();
+  showCart();
+};
+renderCatalog();
+
+const intro = document.querySelector("#intro");
+const introVideo = document.querySelector("#introVideo");
+const shop = document.querySelector("#shop");
+const skipIntro = document.querySelector("#skipIntro");
+const playIntro = document.querySelector("#playIntro");
+const replayIntro = document.querySelector("#replayIntro");
+let introActive = false;
+let startTimer;
+let closeTimer;
+let sourceIndex = 0;
+const introSources = ["safety-intro.mp4", "https://assets.mixkit.co/videos/1440/1440-720.mp4"];
+
+function finishIntro() {
+  if (!introActive) return;
+  introActive = false;
+  clearTimeout(startTimer);
+  introVideo.pause();
+  intro.classList.add("fade");
+  shop.inert = false;
+  closeTimer = setTimeout(() => { intro.hidden = true; }, 350);
+}
+
+function playVideo() {
+  clearTimeout(startTimer);
+  startTimer = setTimeout(() => { if (introActive) playIntro.hidden = false; }, 1600);
+  introVideo.muted = true;
+  introVideo.play().catch(() => {
+    if (introActive) playIntro.hidden = false;
+  });
+}
+
+function openIntro() {
+  clearTimeout(closeTimer);
+  introActive = true;
+  intro.classList.remove("fade");
+  intro.hidden = false;
+  shop.inert = true;
+  playIntro.hidden = true;
+  sourceIndex = 0;
+  introVideo.src = introSources[sourceIndex];
+  playVideo();
+}
+
+introVideo.addEventListener("playing", () => {
+  clearTimeout(startTimer);
+  playIntro.hidden = true;
+});
+introVideo.addEventListener("timeupdate", () => {
+  if (introVideo.currentTime >= 5) finishIntro();
+});
+introVideo.addEventListener("ended", finishIntro);
+introVideo.addEventListener("error", () => {
+  if (!introActive || sourceIndex + 1 >= introSources.length) return;
+  introVideo.src = introSources[++sourceIndex];
+  playVideo();
+});
+skipIntro.onclick = () => {
+  finishIntro();
+  categoryButtons[0].focus();
+};
+playIntro.onclick = playVideo;
+replayIntro.onclick = openIntro;
+
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !location.hash) {
+  openIntro();
+}
+</script>
+</html>
